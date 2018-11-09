@@ -19,5 +19,6 @@ We encourage you to get creative with your projects by adding additional functio
 ## Stuck? Got Questions?
 
 If you are struggling with getting started on the project or implementing a particular functionality, please remember to use your mentorship services, your student community, and Knowledge.
+
 If you are having any problems submitting your project or wish to check on the status of your submission, please email us at *react-support@udacity.com*.
 
